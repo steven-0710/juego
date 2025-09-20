@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atrapa los Objetos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ATRAPA LOS OBJETOS</h1>
+            <div class="hud">
+                <span id="score">Puntuación: 0</span>
+                <span id="lives">Vidas: 3</span>
+            </div>
+            <div class="high-score-hud">
+                <span id="highScore">Mejor: 0</span>
+            </div>
+        </header>
+
+        <canvas id="gameCanvas" width="480" height="640" aria-label="Lienzo del juego"></canvas>
+
+        <div class="controls">
+            <button id="startBtn">Iniciar</button>
+            <button id="pauseBtn" disabled>Pausar</button>
+            <button id="restartBtn" disabled>Reiniciar</button>
+        </div>
+        
+        <footer>
+            <p>© 2025 - Juego hecho con HTML, CSS y JavaScript</p>
+        </footer>
+    </div>
+
+    <audio id="catchSound" src="sounds/catch.mp3" preload="auto"></audio>
+    <audio id="missSound" src="sounds/miss.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
